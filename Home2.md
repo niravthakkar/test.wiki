@@ -31,9 +31,7 @@ RHEL6.6:
 RHEL7.1:
 ```
 	yum -y update 
-	yum install -y git \
-				   java \
-				   ant
+	yum install -y git java ant
 ```
 
 SLES12:
