@@ -37,30 +37,13 @@ RHEL7.1:
 SLES12:
 ```
 	zypper -n update
-	zypper install -y  git \
-					openssl \
-					libtool \
-					autoconf \
-					make \
-					pcre \
-					pcre-devel \
-					libxml2-devel\
-					ant
+	zypper install -y  git openssl libtool autoconf make pcre pcre-devel libxml2-devel ant
 ```
 
 SLES11:
 ```
 	zypper -n update
-	zypper install -y  git \
-					openssl \
-					libtool \
-					autoconf \
-					make \
-					pcre \
-					pcre-devel \
-					libxml2-devel \
-					tar \
-					java-1_7_0-ibm-devel
+	zypper install -y  git openssl libtool autoconf make pcre pcre-devel libxml2-devel tar java-1_7_0-ibm-devel
 ```
 
 Install Ant on SLES11/RHEL6.6 using following steps:-				   
