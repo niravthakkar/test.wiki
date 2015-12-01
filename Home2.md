@@ -83,7 +83,7 @@ Set environment variables on RHEL6.6:
    ant test -Djava.awt.headless=true
  
  	##### Note: 
-	The failing test case is due to SVN Version which is irrelevant and failing on X86 also.
+	The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
         
 
 ### Reference:
