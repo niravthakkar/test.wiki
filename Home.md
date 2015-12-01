@@ -5,6 +5,9 @@ Doxygen version 1.8.10 has been successfully built and tested for Linux on z Sys
 ### Version
 1.8.10
 
+#### _**General Note:**_
+_When following the steps below please use a standard permission user unless otherwise specified._
+
 ### Section 1: Install the following Dependencies
 
 *	git (or git-core)
@@ -138,7 +141,7 @@ SLES11:
 
 ### Section 2: Install dependencies for make docs command
 
-*	Install the required  Perl modules using CPAN and set the Environment variables
+*	Install the required  Perl modules using CPAN and set the environment variables
 	
 		export PATH=$PATH:/root/perl5/bin
 		export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
@@ -148,7 +151,7 @@ SLES11:
 		cpan Test::More
 		cpan File::Path
 
-*	Install the required dependencies for latex
+*	Install the required dependencies for Latex
 
 		wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
 		wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
@@ -183,7 +186,7 @@ SLES11:
 		mv epstopdf.pl /usr/local/bin/epstopdf 
 		chmod a+x /usr/local/bin/epstopdf
       
-* 	The files are made available to latex by placing at specific location 
+* 	The files are made available to Latex by placing at specific location 
 
 		cp *.sty /usr/share/texmf/tex/latex/
 		mktexlsr
@@ -209,7 +212,7 @@ SLES11:
         make
         make install 
 
-4. Build Doxygen using cmake
+4. Build Doxygen using CMAKE
 
          cd ..
          cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
