@@ -5,9 +5,11 @@ Doxygen version 1.8.10 has been successfully built and tested for Linux on z Sys
 ### Version
 1.8.10
 
+
 #### _**General Note:**_
 _When following the steps below please use a standard permission user unless otherwise specified._
 
+ 
 ### Section 1: Install the following Dependencies
 
 *	git (or git-core)
