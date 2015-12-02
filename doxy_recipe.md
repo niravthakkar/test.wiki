@@ -33,7 +33,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
  ```
 
 2. Use CPAN to install Perl modules:
-```	
+   ```	
       export PATH=$PATH:/root/perl5/bin
       export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
       export PERL_LOCAL_LIB_ROOT=$PERL_LOCAL_LIB_ROOT:/root/perl5
@@ -41,7 +41,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       export PERL_MM_OPT=$PERL_MM_OPT:"INSTALL_BASE=/root/perl5"
       cpan Test::More
       cpan File::Path
-```
+   ```
 ##### Note
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
 
