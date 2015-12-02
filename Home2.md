@@ -46,19 +46,19 @@ SLES11:
 	zypper install -y  git openssl libtool autoconf make pcre pcre-devel libxml2-devel tar java-1_7_0-ibm-devel
 ```
 
-Install Ant on SLES11/RHEL6.6 using following steps:-				   
+### Install Ant on SLES11/RHEL6.6 using following steps:				   
 ```
 	wget http://archive.apache.org/dist/ant/binaries/apache-ant-1.9.3-bin.tar.gz 
 	tar zxf apache-ant-1.9.3-bin.tar.gz
 ```
 
-Set environment variables on SLES11:		
+### Set environment variables on SLES11:		
 ```
 	export ANT_HOME=/apache-ant-1.9.3
 	export PATH=$PATH:$ANT_HOME/bin
 ```
 
-Set environment variables on RHEL6.6:
+### Set environment variables on RHEL6.6:
 ```		
   	export ANT_HOME=/apache-ant-1.9.3
 	export PATH=$PATH:$ANT_HOME/bin
@@ -68,23 +68,28 @@ Set environment variables on RHEL6.6:
 
 ### Section 2: Build and install Apache JMeter
 
-1. Clone Source
+1. Get the Source
+```
 
 	git clone https://github.com/apache/jmeter.git
 
 	cd /jmeter && git checkout v2_13
+```
 
 2. Build Apache JMeter
+```
 
    cd /jmeter && ant download_jars && ant 
+```
 		
 3. Run the functional test suite
+```
 
    ant test -Djava.awt.headless=true
  
- 	##### Note: 
-	The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
-        
+```        
+ ##### Note: 
+The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
 
 ### Reference:
 
