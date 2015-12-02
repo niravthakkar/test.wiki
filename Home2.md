@@ -87,7 +87,7 @@ SLES11:
 
    ant test -Djava.awt.headless=true
 
-Note: 
+### Note: 
 The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
  
 ```        
