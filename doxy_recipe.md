@@ -49,7 +49,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 
 3. Install dependencies(latex) for make docs command
 
-```
+ ```
       wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
       wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
       wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx
@@ -76,7 +76,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
-```
+ ```
  *  Perform the following steps for SLES12
    ```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
