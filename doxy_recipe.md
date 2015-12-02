@@ -9,6 +9,7 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
 2. A directory /<source_root>/ will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
 
 ### Building Doxygen
+
 1. Install standard utilities, packages and platform specific dependencies :
 
 RHEL7.1:
@@ -32,9 +33,7 @@ SLES11:
 
 ```
 
-### Section 2: Install dependencies for make docs command
-
-*	Use CPAN to install Perl modules and set the Environment variables
+2. Use CPAN to install Perl modules 
 	
 		export PATH=$PATH:/root/perl5/bin
 		export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
@@ -49,7 +48,7 @@ SLES11:
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 
-*	Install the required dependencies for latex
+3.  Install dependencies(latex) for make docs command
 
 		wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
 		wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
@@ -89,18 +88,32 @@ SLES11:
 		cp *.sty /usr/share/texmf/tex/latex/
 		mktexlsr
 
-### Section 3: Build and install Doxygen
-1. Get the source
+4. Create a working directory with write permission to use as a Doxygen installation workspace  
+(Referred to as /<source_root>/ from this point on) :  
+```
+      mkdir /<source_root>/
+      cd /<source_root>/
+```
 
-        git clone --branch Release_1_8_10 https://github.com/doxygen/doxygen.git/
-        
-2. Create a build directory where the output should be stored
+
+5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
+    
+##### Note
+      It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+
+```
+      git clone https://github.com/doxygen/doxygen.git/
+      cd doxygen
+      git checkout Release_1_8_10
+```
+
+6. Create a build directory where the output should be stored
 
         cd doxygen
         mkdir build
         cd build
 
-3. Build CMAKE_2.8.12.1
+7. Build CMAKE_2.8.12.1
 
         wget http://www.cmake.org/files/v2.8/cmake-2.8.12.1.tar.gz
         gzip -d cmake-2.8.12.1.tar.gz
@@ -110,7 +123,7 @@ SLES11:
         make
         make install 
 
-4. Build Doxygen using cmake
+8. Build Doxygen using cmake
 
          cd ..
          cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
@@ -118,7 +131,7 @@ SLES11:
          make docs
          make install 
 
-5. Run the functional test suite
+9. Run the functional test suite
 
          make tests
 
