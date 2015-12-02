@@ -44,12 +44,11 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
    ```
 ##### Note
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
-
 ##### Note
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 3. Install dependencies(latex) for make docs command
-```
+   ```
       wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
       wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
       wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx
@@ -76,7 +75,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
-```
+   ```
 *  Perform the following steps for SLES12
    ```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
@@ -100,22 +99,22 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
-  It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
- ```
+   It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+   ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
       git checkout Release_1_8_10
- ```
+   ```
 
 6. Create a build directory where the output should be stored
- ```
+   ```
         cd doxygen
         mkdir build
         cd build
- ```
+   ```
 
 7. Build CMAKE_2.8.12.1
- ```
+   ```
       wget http://www.cmake.org/files/v2.8/cmake-2.8.12.1.tar.gz
       gzip -d cmake-2.8.12.1.tar.gz
       tar xvf cmake-2.8.12.1.tar
@@ -123,19 +122,19 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       ./configure --prefix=/cmake-2.8.12.1/cmake
       make
       make install 
- ```
+   ```
 8. Build Doxygen using cmake
- ```
+   ```
       cd ..
       cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
       make
       make docs
       make install 
- ```
+   ```
 9. Run the functional test suite
- ```
+   ```
       make tests
- ```  
+   ```  
 
 ### References:
 https://github.com/doxygen/doxygen  
