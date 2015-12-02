@@ -42,10 +42,10 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       cpan Test::More
       cpan File::Path
    ```
-##### Note
-        If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
-##### Note
-        If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
+###### Note
+      If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
+###### Note
+      If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 3. Install dependencies(latex) for make docs command
    ```
@@ -97,13 +97,14 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
-##### Note
-        It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
-   ```
+###### Note
+     It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+
+      ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
       git checkout Release_1_8_10
-   ```
+      ```
 
 6. Create a build directory where the output should be stored
    ```
