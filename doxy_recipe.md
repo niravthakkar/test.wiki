@@ -33,7 +33,7 @@ SLES11:
 
 ```
 
-2. Use CPAN to install Perl modules 
+2. Use CPAN to install Perl modules:
 ```	
       export PATH=$PATH:/root/perl5/bin
       export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
