@@ -31,6 +31,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
  ```
       zypper install -y git flex bison gcc gcc-c++ make openssl wget tar libqt4-devel libxml2-devel texlive ghostscript-devel texlive-bin-tools unzip graphviz python-xml libxml2-devel perl perl-YAML zip texlive*
  ```
+
 2. Use CPAN to install Perl modules:
  ```	
       export PATH=$PATH:/root/perl5/bin
@@ -134,10 +135,11 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 9. Run the functional test suite
  ```
       make tests
- ```
+ ```  
+
 ### References:
 https://github.com/doxygen/doxygen  
-		
+
 
 > 	The information provided in this article is accurate at the time of writing, but on-going development in the 
 > 	open-source projects involved may make the information incorrect or obsolete. Please contact us on [developerWorks](https://www.ibm.com/developerworks/community/groups/community/lozopensource)
