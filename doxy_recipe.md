@@ -86,7 +86,6 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
    ```
       cp *.sty /usr/share/texmf/tex/latex/
       mktexlsr
-
    ```
 
 4. Create a working directory with write permission to use as a Doxygen installation workspace  
@@ -99,7 +98,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
-   It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+      It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
    ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
@@ -138,7 +137,8 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 
 ### References:
 https://github.com/doxygen/doxygen  
-
+  
+  
 
 > 	The information provided in this article is accurate at the time of writing, but on-going development in the 
 > 	open-source projects involved may make the information incorrect or obsolete. Please contact us on [developerWorks](https://www.ibm.com/developerworks/community/groups/community/lozopensource)
