@@ -65,31 +65,28 @@ SLES11:
 	export JAVA_HOME=/usr/lib/jvm/java-1.7.1-ibm-1.7.1.3.10.s390x/
 	export PATH=$PATH:$JAVA_HOME/bin
 ```
-1. 
-### Section 2: Build and install Apache JMeter
+### Section 2: Build and Install Apache Jmeter
 
-1. Get the Source
-```
+1. Get the source
 
-	git clone https://github.com/apache/jmeter.git
+      ```
+      git clone https://github.com/apache/jmeter.git
 
-	cd /jmeter && git checkout v2_13
-```
+      cd /jmeter && git checkout v2_13
+      ```
 
-2. Build Apache JMeter
-```
+2. Build Apache Jmeter
+      ```
+      cd /jmeter && ant download_jars && ant
+      ```
 
-   cd /jmeter && ant download_jars && ant 
-```
-		
-3. Run the functional test suite
-```
-
-   ant test -Djava.awt.headless=true
- 
-```        
+3. Run the functional test-suite
+      ```
+      ant test -Djava.awt.headless=true
+      ```
 ##### Note: 
-The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
+      The failing test case(TestSaveService) is due to SVN Version which is irrelevant.
+
 
 ### Reference:
 
