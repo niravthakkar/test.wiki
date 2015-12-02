@@ -10,7 +10,7 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
 
 ### Building Doxygen
 
-  1. Install standard utilities, packages and platform specific dependencies :
+1. Install standard utilities, packages and platform specific dependencies :
 
   RHEL7.1:
 ```
