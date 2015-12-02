@@ -42,7 +42,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       cpan Test::More
       cpan File::Path
    ```
-###### __Note__
+###### _Note_
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
 ###### _Note_
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
