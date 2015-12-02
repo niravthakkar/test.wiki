@@ -77,13 +77,15 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
  ```
- *  Perform the following steps for SLES12
+ *  Perform the following steps for SLES12  
+
    ```  
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl  
       mv epstopdf.pl /usr/local/bin/epstopdf  
       chmod a+x /usr/local/bin/epstopdf
    ```      
- *  The files are made available to latex by placing at specific location 
+ *  The files are made available to latex by placing at specific location  
+
    ```  
       cp *.sty /usr/share/texmf/tex/latex/  
       mktexlsr
