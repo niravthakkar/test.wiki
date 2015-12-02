@@ -126,7 +126,8 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       make  
       make install  
    ```
-8. Build Doxygen using cmake
+8. Build Doxygen using cmake  
+
    ```
       cd ..
       cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
@@ -134,7 +135,8 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       make docs  
       make install 
    ```
-9. Run the functional test suite
+9. Run the functional test suite  
+
    ```
       make tests
    ```  
