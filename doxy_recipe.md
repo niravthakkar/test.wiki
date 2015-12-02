@@ -43,7 +43,6 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
       cpan Test::More
       cpan File::Path
 ```
-
 ##### Note
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
 
@@ -91,6 +90,8 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
       cp *.sty /usr/share/texmf/tex/latex/
       mktexlsr
 
+```
+
 4. Create a working directory with write permission to use as a Doxygen installation workspace  
 (Referred to as /<source_root>/ from this point on) :  
 ```
@@ -124,7 +125,7 @@ It is not necessary to checkout a specifc version. The example below downloads 1
       ./configure --prefix=/cmake-2.8.12.1/cmake
       make
       make install 
-
+```
 8. Build Doxygen using cmake
 ```
       cd ..
