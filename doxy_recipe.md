@@ -6,7 +6,7 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
       
 i). When following the steps below please use a standard permission user unless otherwise specified.
 
-ii). A directory /<source_root>/ will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
+ii). A directory /'<source_root'>/ will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
 
 ### Building Doxygen
 
