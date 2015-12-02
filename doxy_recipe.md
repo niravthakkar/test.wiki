@@ -6,28 +6,28 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
       
 1. When following the steps below please use a standard permission user unless otherwise specified.
 
-2. A directory /<source_root>/ will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
+2. A directory /source_root/ will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
 
 ### Building Doxygen
 
 1.  Install standard utilities, packages and platform specific dependencies :
 
-  RHEL7.1:
+RHEL7.1:
 ```
         yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x latex ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
 		
 ```
-  RHEL6.6:
+RHEL6.6:
 ```
         yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x texlive-latex.s390x  ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
 		
 ```
-  SLES12:
+SLES12:
 ```
         zypper install -y git flex bison gcc gcc-c++ python-xml libxml2-tools libxml2-devel texlive-bibtex-bin make perl-Test-Simple.noarch  openssl wget tar libqt4-devel latex ghostscript texlive unzip graphviz perl perl-YAML zip texlive*
 
 ```
-  SLES11:
+SLES11:
 ```
         zypper install -y git flex bison gcc gcc-c++ make openssl wget tar libqt4-devel libxml2-devel texlive ghostscript-devel texlive-bin-tools unzip graphviz python-xml libxml2-devel perl perl-YAML zip texlive*
 
