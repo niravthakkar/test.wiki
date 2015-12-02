@@ -101,8 +101,7 @@ SLES11:
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
-      It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
-
+It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
 ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
