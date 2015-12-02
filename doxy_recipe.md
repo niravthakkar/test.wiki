@@ -89,7 +89,8 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
    ```
 
 4. Create a working directory with write permission to use as a Doxygen installation workspace  
-(Referred to as /<source_root>/ from this point on) :  
+(Referred to as /<source_root>/ from this point on) :
+
    ```
       mkdir /<source_root>/
       cd /<source_root>/
