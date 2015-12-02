@@ -33,7 +33,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
  ```
 
 2. Use CPAN to install Perl modules:
- ```	
+```	
       export PATH=$PATH:/root/perl5/bin
       export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
       export PERL_LOCAL_LIB_ROOT=$PERL_LOCAL_LIB_ROOT:/root/perl5
@@ -41,7 +41,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       export PERL_MM_OPT=$PERL_MM_OPT:"INSTALL_BASE=/root/perl5"
       cpan Test::More
       cpan File::Path
- ```
+```
 ##### Note
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
 
@@ -49,7 +49,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 3. Install dependencies(latex) for make docs command
- ```
+```
       wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
       wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
       wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx
@@ -76,26 +76,26 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
- ```
+```
 *  Perform the following steps for SLES12
- ```
+   ```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
       mv epstopdf.pl /usr/local/bin/epstopdf 
       chmod a+x /usr/local/bin/epstopdf
- ```      
+   ```      
 *  The files are made available to latex by placing at specific location 
- ```
+   ```
       cp *.sty /usr/share/texmf/tex/latex/
       mktexlsr
 
- ```
+   ```
 
 4. Create a working directory with write permission to use as a Doxygen installation workspace  
 (Referred to as /<source_root>/ from this point on) :  
- ```
+   ```
       mkdir /<source_root>/
       cd /<source_root>/
- ```
+   ```
 
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
