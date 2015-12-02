@@ -10,7 +10,7 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
 
 ### Building Doxygen
 
-1.  Install standard utilities, packages and platform specific dependencies :
+1. Install standard utilities, packages and platform specific dependencies :
 
 RHEL7.1:
 ```
@@ -33,7 +33,7 @@ SLES11:
 
 ```
 
-2.  Use CPAN to install Perl modules:
+2. Use CPAN to install Perl modules:
 ```	
       export PATH=$PATH:/root/perl5/bin
       export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
@@ -50,7 +50,7 @@ SLES11:
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 
-3.  Install dependencies(latex) for make docs command
+3. Install dependencies(latex) for make docs command
 ```
       wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
       wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
@@ -92,14 +92,14 @@ SLES11:
 
 ```
 
-4.  Create a working directory with write permission to use as a Doxygen installation workspace  
+4. Create a working directory with write permission to use as a Doxygen installation workspace  
 (Referred to as /<source_root>/ from this point on) :  
 ```
       mkdir /<source_root>/
       cd /<source_root>/
 ```
 
-5.  Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
+5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
 It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
@@ -109,14 +109,14 @@ It is not necessary to checkout a specifc version. The example below downloads 1
       git checkout Release_1_8_10
 ```
 
-6.  Create a build directory where the output should be stored
+6. Create a build directory where the output should be stored
 ```
         cd doxygen
         mkdir build
         cd build
 ```
 
-7.  Build CMAKE_2.8.12.1
+7. Build CMAKE_2.8.12.1
 ```
       wget http://www.cmake.org/files/v2.8/cmake-2.8.12.1.tar.gz
       gzip -d cmake-2.8.12.1.tar.gz
@@ -126,7 +126,7 @@ It is not necessary to checkout a specifc version. The example below downloads 1
       make
       make install 
 ```
-8.  Build Doxygen using cmake
+8. Build Doxygen using cmake
 ```
       cd ..
       cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
@@ -134,7 +134,7 @@ It is not necessary to checkout a specifc version. The example below downloads 1
       make docs
       make install 
 ```
-9.  Run the functional test suite
+9. Run the functional test suite
 ```
       make tests
 ```
