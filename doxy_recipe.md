@@ -49,33 +49,34 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
 
 3. Install dependencies(latex) for make docs command
 
-`      wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty`
-      `wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx`
-      `wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.ins `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.pdf `
-      `latex xtab.ins `
+```
+      wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
+      wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
+      wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx
+      wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.ins 
+      wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.pdf 
+      latex xtab.ins 
 		
-      `wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.dtx`
-      `wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.ins `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.pdf `
-      `latex sectsty.ins `
+      wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.dtx
+      wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.ins 
+      wget http://mirrors.ctan.org/macros/latex/contrib/sectsty/sectsty.pdf 
+      latex sectsty.ins 
 		
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.dtx `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.ins `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.pdf `
-      `latex tocloft.ins `
+      wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.dtx 
+      wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.ins 
+      wget http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.pdf 
+      latex tocloft.ins 
 		
-      `wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.dtx `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.ins `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.pdf `
-      `latex appendix.ins `
+      wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.dtx 
+      wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.ins 
+      wget http://mirrors.ctan.org/macros/latex/contrib/appendix/appendix.pdf 
+      latex appendix.ins 
 		
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.dtx `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins `
-      `wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf `
-      `latex tabu.ins`
-
+      wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.dtx 
+      wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
+      wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
+      latex tabu.ins
+```
  *  Perform the following steps for SLES12
    ```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
