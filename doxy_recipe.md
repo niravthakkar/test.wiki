@@ -32,7 +32,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       zypper install -y git flex bison gcc gcc-c++ make openssl wget tar libqt4-devel libxml2-devel texlive ghostscript-devel texlive-bin-tools unzip graphviz python-xml libxml2-devel perl perl-YAML zip texlive*
  ```
 2. Use CPAN to install Perl modules:
-```	
+ ```	
       export PATH=$PATH:/root/perl5/bin
       export PERL5LIB=$PERL5LIB:/root/perl5/lib/perl5
       export PERL_LOCAL_LIB_ROOT=$PERL_LOCAL_LIB_ROOT:/root/perl5
@@ -40,7 +40,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       export PERL_MM_OPT=$PERL_MM_OPT:"INSTALL_BASE=/root/perl5"
       cpan Test::More
       cpan File::Path
-```
+ ```
 ##### Note
       If CPAN has not previously been setup it asks setup/configuration questions before the requested Perl module is installed. The answers can be site specific, but as a guideline, it is generally OK to accept the defaults or suggestions offered.  
 
@@ -48,7 +48,7 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       If Perl fails to build, it may be because 'echo port 7 ' is commented out in the services file. Please check in the /etc/services file, that the following lines exist and are active (e.g. Not preceeded by a # symbol to comment them out).
 
 3. Install dependencies(latex) for make docs command
-```
+ ```
       wget http://mirrors.ctan.org/macros/latex/contrib/multirow/multirow.sty
       wget  http://mirrors.ctan.org/macros/latex/contrib/import/import.sty 
       wget http://mirrors.ctan.org/macros/latex/contrib/xtab/xtab.dtx
@@ -75,46 +75,46 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
-```
+ ```
 *  Perform the following steps for SLES12
-```
+ ```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
       mv epstopdf.pl /usr/local/bin/epstopdf 
       chmod a+x /usr/local/bin/epstopdf
-```      
+ ```      
 *  The files are made available to latex by placing at specific location 
-```
+ ```
       cp *.sty /usr/share/texmf/tex/latex/
       mktexlsr
 
-```
+ ```
 
 4. Create a working directory with write permission to use as a Doxygen installation workspace  
 (Referred to as /<source_root>/ from this point on) :  
-```
+ ```
       mkdir /<source_root>/
       cd /<source_root>/
-```
+ ```
 
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
   It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
-```
+ ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
       git checkout Release_1_8_10
-```
+ ```
 
 6. Create a build directory where the output should be stored
-```
+ ```
         cd doxygen
         mkdir build
         cd build
-```
+ ```
 
 7. Build CMAKE_2.8.12.1
-```
+ ```
       wget http://www.cmake.org/files/v2.8/cmake-2.8.12.1.tar.gz
       gzip -d cmake-2.8.12.1.tar.gz
       tar xvf cmake-2.8.12.1.tar
@@ -122,18 +122,22 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       ./configure --prefix=/cmake-2.8.12.1/cmake
       make
       make install 
-```
+ ```
 8. Build Doxygen using cmake
-```
+ ```
       cd ..
       cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
       make
       make docs
       make install 
-```
+ ```
 9. Run the functional test suite
-```
+ ```
       make tests
-```
+ ```
 ### References:
 https://github.com/doxygen/doxygen		
+
+> 	The information provided in this article is accurate at the time of writing, but on-going development in the 
+> 	open-source projects involved may make the information incorrect or obsolete. Please contact us on [developerWorks](https://www.ibm.com/developerworks/community/groups/community/lozopensource)
+> 	if you have any questions or feedback.
