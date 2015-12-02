@@ -95,16 +95,15 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       cd /<source_root>/
    ```
 
-5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
-    
-###### Note
-     It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
-
+5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen : 
       ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
       git checkout Release_1_8_10
       ```
+###### Note
+       It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+  
 
 6. Create a build directory where the output should be stored
    ```
@@ -120,15 +119,15 @@ ii). A directory /source_root/ will be referred to in these instructions, this i
       tar xvf cmake-2.8.12.1.tar
       cd cmake-2.8.12.1
       ./configure --prefix=/cmake-2.8.12.1/cmake
-      make
-      make install 
+      make  
+      make install  
    ```
 8. Build Doxygen using cmake
    ```
       cd ..
       cmake-2.8.12.1/bin/cmake -G "Unix Makefiles" -Dbuild_doc=ON -Dbuild_wizard=YES .. 
-      make
-      make docs
+      make  
+      make docs  
       make install 
    ```
 9. Run the functional test suite
