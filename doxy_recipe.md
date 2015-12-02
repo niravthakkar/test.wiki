@@ -12,24 +12,24 @@ Doxygen can be built for Linux on z Systems running RHEL 6.6, RHEL 7.1, SLES 11 
 
 1. Install standard utilities, packages and platform specific dependencies :
 
-RHEL7.1:
+ RHEL7.1:
 ```
-        yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x latex ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
+      yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x latex ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
 		
 ```
-RHEL6.6:
+ RHEL6.6:
 ```
-        yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x texlive-latex.s390x  ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
+      yum install -y git flex bison gcc gcc-c++ texlive-bibtex-bin make perl-Test-Simple.noarch openssl wget tar cpan qt-devel-4.8.5-8.el7.s390x texlive-latex.s390x  ghostscript texlive unzip texlive-epstopdf.noarch texlive.s390x 
 		
 ```
-SLES12:
+ SLES12:
 ```
-        zypper install -y git flex bison gcc gcc-c++ python-xml libxml2-tools libxml2-devel texlive-bibtex-bin make perl-Test-Simple.noarch  openssl wget tar libqt4-devel latex ghostscript texlive unzip graphviz perl perl-YAML zip texlive*
+      zypper install -y git flex bison gcc gcc-c++ python-xml libxml2-tools libxml2-devel texlive-bibtex-bin make perl-Test-Simple.noarch  openssl wget tar libqt4-devel latex ghostscript texlive unzip graphviz perl perl-YAML zip texlive*
 
 ```
-SLES11:
+ SLES11:
 ```
-        zypper install -y git flex bison gcc gcc-c++ make openssl wget tar libqt4-devel libxml2-devel texlive ghostscript-devel texlive-bin-tools unzip graphviz python-xml libxml2-devel perl perl-YAML zip texlive*
+      zypper install -y git flex bison gcc gcc-c++ make openssl wget tar libqt4-devel libxml2-devel texlive ghostscript-devel texlive-bin-tools unzip graphviz python-xml libxml2-devel perl perl-YAML zip texlive*
 
 ```
 
@@ -78,15 +78,15 @@ SLES11:
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.ins 
       wget http://mirrors.ctan.org/macros/latex/contrib/tabu/tabu.pdf 
       latex tabu.ins
-
-* Perform the following steps for SLES12
-
+```
+*  Perform the following steps for SLES12
+```
       wget http://mirrors.ctan.org/support/epstopdf/epstopdf.pl 
       mv epstopdf.pl /usr/local/bin/epstopdf 
       chmod a+x /usr/local/bin/epstopdf
-      
-* The files are made available to latex by placing at specific location 
-
+```      
+*  The files are made available to latex by placing at specific location 
+```
       cp *.sty /usr/share/texmf/tex/latex/
       mktexlsr
 
@@ -102,7 +102,7 @@ SLES11:
 5. Check-out Doxygen from github, it will be placed in a sub-directory doxygen :
     
 ##### Note
-It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
+  It is not necessary to checkout a specifc version. The example below downloads 1.8.10 version, that was current when this recipe was created.  
 ```
       git clone https://github.com/doxygen/doxygen.git/
       cd doxygen
