@@ -8,7 +8,7 @@
 _**General Notes:**_ 	 
 i) When following the steps below please use a standard permission user unless otherwise specified.
 
-ii) A directory '/\<source_root\>/' will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
+ii) A directory '/<source_root>/' will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
 
 ### Section 1: Install the following Dependencies
 *	git (or git-core)
@@ -56,13 +56,13 @@ SLES11:
 
 ### Set environment variables on SLES11:		
 ```
-	export ANT_HOME=/<source_dir>/apache-ant-1.9.3
+	export ANT_HOME=/<source_root>/apache-ant-1.9.3
 	export PATH=$PATH:$ANT_HOME/bin
 ```
 
 ### Set environment variables on RHEL6.6:
 ```		
-  	export ANT_HOME=/<source_dir>/apache-ant-1.9.3
+  	export ANT_HOME=/<source_root>/apache-ant-1.9.3
 	export PATH=$PATH:$ANT_HOME/bin
 	export JAVA_HOME=/usr/lib/jvm/java-1.7.1-ibm-1.7.1.3.20.s390x/
 	export PATH=$PATH:$JAVA_HOME/bin
@@ -72,14 +72,14 @@ SLES11:
 1. Get the source
 
       ```
-      cd /<source_dir>
+      cd /<source_root>
       git clone https://github.com/apache/jmeter.git
-      cd /<source_dir>/jmeter && git checkout v2_13
+      cd /<source_root>/jmeter && git checkout v2_13
       ```
 
 2. Build Apache Jmeter
       ```
-      cd /<source_dir>/jmeter  
+      cd /<source_root>/jmeter  
       ant download_jars  
       ant
       ```
