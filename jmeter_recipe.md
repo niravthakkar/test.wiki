@@ -49,7 +49,7 @@ SLES11:
 
 ### Install Ant on SLES11/RHEL6.6 using following steps:				   
 ```
-    cd /<source_root>/
+    cd /<source_root>
 	wget http://archive.apache.org/dist/ant/binaries/apache-ant-1.9.3-bin.tar.gz 
 	tar zxf apache-ant-1.9.3-bin.tar.gz
 ```
