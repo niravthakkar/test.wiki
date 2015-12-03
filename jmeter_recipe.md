@@ -8,7 +8,7 @@
 _**General Notes:**_ 	 
 i) When following the steps below please use a standard permission user unless otherwise specified.
 
-ii) A directory '/<source_root>/' will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
+ii) A directory '/\<source_root\>/' will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it.
 
 ### Section 1: Install the following Dependencies
 *	git (or git-core)
